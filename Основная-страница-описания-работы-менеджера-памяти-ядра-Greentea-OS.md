@@ -6,7 +6,7 @@
 
 
 
-* [В основное меню ядра](https://github.com/NotDead/Kernel/wiki/Теоретическое-проектирование-ядра-GreenteaOS)
+
 * [На домашнюю](https://github.com/NotDead/Kernel/wiki)
 
 
