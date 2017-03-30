@@ -6,6 +6,6 @@
 
 
 
-*[В основное меню]()
+*[В основное меню](https://github.com/NotDead/Kernel/wiki/Теоретическое-проектирование-ядра-GreenteaOS)
 
 
